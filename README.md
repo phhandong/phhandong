@@ -5,7 +5,7 @@
 </p>
 
 
-**Currently an undergraduate student major in Robotics at Harbin Engineering University.**
+**Currently an master student major in Robotics at Harbin Engineering University.**
 
 **Aspiring to become a pirate with the humor of an engineer and the rigor of a scholar.**
 
